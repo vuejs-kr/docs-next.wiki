@@ -7,6 +7,12 @@ https://gitlocalize.com/repo/5120
 
 * 원본 doc-next 와의 동기화는 가급적 매일 fetch 하겠습니다. 
 
+* 번역은 2020-08-05에 시작해서
+* 최초 오픈을 2020-12-20에 했습니다. 
+* https://v3.vuejs-korea.org 
+* 본가와 마찬가지로 netlify.com 에서 호스팅 중입니다 
+
+
 ----
 # 번역 가이드 
 * https://kr.vuejs.org/v2/guide/ 에 V2 문서가 있습니다. 기본적인 번역 단어 선택은 V2 문서를 기준으로 해주세요. 
